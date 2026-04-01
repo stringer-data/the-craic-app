@@ -1,7 +1,7 @@
 # Story Wars — MVP Build Spec
 **Version:** 1.1 (Mobile Web first; native later)
 **Date:** 2026-03-31
-**Purpose:** Everything needed to build Phase 2 MVP in Cursor. Phase 1 (manual WhatsApp pilot) must run first. This spec is written assuming the pilot has validated the core loop.
+**Purpose:** Everything needed to build Phase 2 MVP in Cursor. Phase 1 (manual WhatsApp pilot) must run first. This spec is written assuming  pilot has validated the core loop.
 
 ---
 
