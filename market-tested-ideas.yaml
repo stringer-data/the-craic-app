@@ -1,0 +1,84 @@
+market_tested_ideas:
+
+  - id: IDEA-001
+    name: "Core App — Weekly Voice Prompt + Group Reveal + Awards"
+    source: notes.md
+    stage: Market Tested
+    progression: Advance with caution
+    biggest_unresolved_risk: "Weekly cadence + awards mechanic not proven to sustain engagement past week 3"
+    agents_run:
+      - Orchestration
+      - Market Reality
+      - Solution Critic
+      - Validation Plan
+    sent_to_pm: true
+    wedge: "Possible — weekly reveal + voting + awards mechanic is differentiated today but not defensible long-term"
+    key_competitors:
+      - Marco Polo
+      - Remento
+      - StoryWorth
+      - WhatsApp
+
+  - id: IDEA-005
+    name: "Family Organizer as Primary ICP / Distribution Wedge"
+    source: notes.md
+    stage: Market Tested
+    progression: Advance
+    biggest_unresolved_risk: "Whether this user segment is large enough to drive meaningful acquisition, or whether she is a niche power user who does not represent a scalable market"
+    agents_run:
+      - Orchestration
+      - Problem Validator
+      - Market Reality
+    sent_to_pm: true
+    wedge: "Strong — pitch is 'the app does the nagging so you don't have to'; crisp and differentiated vs. all named competitors"
+    target_user: "Women 35–50, typically the daughter or daughter-in-law, who runs the family group chat and coordinates family connection"
+
+  - id: IDEA-A
+    name: "Core Weekly Loop — Prompt + Blind Submission + Monday Reveal"
+    source: story-wars-product-synopsis-v3.md
+    stage: Market Tested
+    progression: Advance with caution
+    biggest_unresolved_risk: "Core loop still unvalidated (no pilot run); blind voting adds a layer of friction that has not been tested"
+    agents_run:
+      - Orchestration
+      - Market Reality
+      - Solution Critic
+      - Validation Plan
+    sent_to_pm: true
+    delta_from_IDEA_001: "Blind voting added. Listener role formalized. Reveal is now a produced sequential episode. These are meaningful design upgrades."
+    v1_recommendation: "Cut voting from v1. Test sequential reveal alone first. Add voting as an experiment only if groups ask for it."
+
+  - id: IDEA-D
+    name: "The Occasion Engine — Three-Tier Occasion System (Hard / Soft / Manufactured)"
+    source: story-wars-product-synopsis-v3.md
+    stage: Market Tested
+    progression: "Advance (phased — prioritize Tier 2, Tier 1 is table stakes, Tier 3 is Year 2+)"
+    biggest_unresolved_risk: "Three tiers are at very different build costs and timelines; Tier 3 requires Year 1 of history to generate any signal"
+    agents_run:
+      - Orchestration
+      - Problem Validator
+      - Market Reality
+      - Solution Critic
+    sent_to_pm: true
+    tiers:
+      tier_1:
+        name: Hard Occasions
+        examples: [Christmas, Thanksgiving, birthdays, "Mother's Day", "Father's Day"]
+        volume: "8/year"
+        role: Acquisition moments
+        build_phase: Phase 2
+        wedge: "Table stakes — StoryWorth and Remento already do this"
+      tier_2:
+        name: Soft Occasions
+        examples: ["first/last day of school", retirement, "someone moves out", "a pet dies", "a big trip ends", "anniversary of losing someone"]
+        volume: "20–30/year"
+        role: "Highest emotional differentiation — nobody markets to these"
+        build_phase: Phase 2 (after core loop validated)
+        wedge: "Strong — no competitor does this; the hero product moment"
+      tier_3:
+        name: Manufactured Occasions
+        examples: ["streak milestones", "first anniversary", "'Last Year' resurface mechanic", "personal calendar integration"]
+        volume: "52/year"
+        role: "Habit through accumulated history"
+        build_phase: "Year 2+ (requires 52 weeks of group history)"
+        wedge: "Real — but cannot exist until Year 1 data accumulates"
